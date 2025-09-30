@@ -79,6 +79,21 @@ public class ItemDao {
         }
     }
 
+    public Item findById(int id) {
+        String sql = "SELECT id, name, price_cents, quantity, active FROM item WHERE id = ?";
+        try (Connection conn = Database.getConnection(); PreparedStatement ps = conn.prepareStatement(sql)) {
+            ps.setInt(1, id);
+            try (ResultSet rs = ps.executeQuery()) {
+                if (rs.next()) {
+                    return map(rs);
+                }
+                return null;
+            }
+        } catch (SQLException e) {
+            throw new RuntimeException("Failed to find item", e);
+        }
+    }
+
     private Item map(ResultSet rs) throws SQLException {
         return new Item(
                 rs.getInt("id"),

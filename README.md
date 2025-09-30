@@ -9,6 +9,7 @@ Java Swing desktop app for a vending machine with admin and customer flows, back
 - Browse items, add to cart, checkout
 - Inventory decrements on purchase
 - Order history view (admin)
+ - Cart editing: remove items, edit quantities, double-click to edit, live total
 
 ### Tech Stack
 - Java 8+
