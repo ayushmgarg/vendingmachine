@@ -70,3 +70,7 @@ pom.xml
 MIT
 
 A simultion of a vending machine for all your needs
+<img width="877" height="521" alt="adminPage" src="https://github.com/user-attachments/assets/f9dcc3a4-a243-4fc1-a965-f2f6a2d3094b" />
+<img width="942" height="553" alt="customerPage" src="https://github.com/user-attachments/assets/32fcb7ab-11f3-4c73-8279-354d25cfaa1e" />
+
+
